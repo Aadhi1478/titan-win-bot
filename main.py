@@ -20,7 +20,6 @@ HEADERS = {
     "Origin": "https://131win1.com",
     "Accept": "application/json, text/plain, /",
 }
-}
 
 
 def extract_number(item: dict):
